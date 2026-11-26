@@ -1,7 +1,7 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
 | **Name:** | VAIBHAV M PRABHU | **Reg. No.:** | 26007145 |
-|---|---|---|---|  **Batch / Section:** | 2026-30|
+|  **Batch / Section:** | 2026-30|
 
 ---
 
